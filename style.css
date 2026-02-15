@@ -1,0 +1,60 @@
+@font-face {
+    font-family: "ZenMaru";
+    src: url("fonts/ZenMaruGothic-Light.ttf") format("truetype");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: "ZenMaru";
+    src: url("fonts/ZenMaruGothic-Regular.ttf") format("truetype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "ZenMaru";
+    src: url("fonts/ZenMaruGothic-Medium.ttf") format("truetype");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "ZenMaru";
+    src: url("fonts/ZenMaruGothic-Bold.ttf") format("truetype");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "ZenMaru";
+    src: url("fonts/ZenMaruGothic-Black.ttf") format("truetype");
+    font-weight: 900;
+}
+body {
+    font-family: "ZenMaru", sans-serif;
+    background-color: #f2f3f5; /* 少し柔らかいグレー */
+    color: #2e2e2e;
+    line-height: 1.9;
+    letter-spacing: 0.03em;
+    margin: 0;
+}
+
+.container {
+    max-width: 720px;
+    margin: 80px auto;
+    padding: 0 24px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 0.8em;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #666;
+    margin-bottom: 1.2em;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 1.4em;
+}
